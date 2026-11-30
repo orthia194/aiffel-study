@@ -44,7 +44,7 @@
 2026 11 25 [🐳☸️ Docker & Kubernetes 기반 MLOps 모델 서빙 정리](https://github.com/orthia194/aiffel-study/blob/main/2026/11/25/README.md)  
 2026 11 26 [Apache Airflow 3.3.2 학습 정리 & LLMOps RAG 파이프라인 실습](https://github.com/orthia194/aiffel-study/blob/main/2026/11/26/README.md)  
 2026 11 27 [📘 LLM Observability & RAG Evaluation Lab (OpenTelemetry + Arize Phoenix)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/27/README.md)  
-2026 11 30 [LLM RAG 서빙 최적화 & 병목 분석](https://github.com/orthia194/aiffel-study/blob/main/2026/11/30/README.md)  
+2026 11 30 [📊 LLM 서비스 모니터링과 A/B 테스트 (LLMOps)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/30/README.md)  
 
 </details>
 
