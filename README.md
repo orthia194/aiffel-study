@@ -48,7 +48,44 @@
 
 </details>
 
+<details>
+<summary>🛠️ LLM Management & LLMOps Toolbox</summary>
 
+## 🛠️ LLM Management & LLMOps Toolbox
+
+LLM 애플리케이션의 개발·배포·평가·운영 전 과정에서 **목적과 상황에 맞게** 활용하는 관리 도구 목록입니다.
+
+### 1. 영역별 도구 및 사용 상황
+
+| 영역 | 도구 | 무슨 상황에 사용하는가? (When to use) |
+| :--- | :--- | :--- |
+| **LLM 추적 · 디버깅**<br>*(Observability)* | **Arize Phoenix** | RAG 검색 문서 품질 확인, 임베딩 드리프트 분석, 에이전트 실행 흐름(Trace) 시각화 및 평가가 필요할 때 |
+| | **Langfuse** | 프롬프트 버전 관리, 요청별 토큰/비용 추적, 유저 피드백 연계를 셀프 호스팅(오픈소스)으로 관리할 때 |
+| | **LangSmith** | LangChain / LangGraph 기반 체인·에이전트의 세부 단계 디버깅과 데이터셋 기반 실험을 진행할 때 |
+| **시스템 감시 · 경보**<br>*(Monitoring)* | **Prometheus** | API/추론 서버의 요청 수(RPS), 에러율, 동시 처리량, P95 응답 시간을 초 단위로 수집하고 장애 경보(Alert)를 걸 때 |
+| | **Grafana** | Prometheus 등에서 수집한 서버/GPU/API 메트릭을 실시간 운영 대시보드로 시각화할 때 |
+| **모델 서빙 · 게이트웨이**<br>*(Serving & Routing)* | **vLLM** | 오픈소스 LLM을 자체 GPU 서버에 올려 높은 처리량(Throughput)으로 프로덕션 API 서빙을 할 때 |
+| | **Ollama** | 로컬 개발 환경에서 경량 오픈소스 LLM을 빠르게 실행해 프로토타이핑 및 테스트할 때 |
+| | **LiteLLM** | OpenAI, Gemini, Claude, 로컬 모델 등 여러 LLM API를 통일된 규격으로 호출하고, 장애 시 폴백(Fallback)·비용 제어를 관리할 때 |
+| **품질 평가 · 테스트**<br>*(Evaluation & CI)* | **RAGAS** | RAG 파이프라인의 검색 정확도(Context Precision/Recall)와 환각 여부(Faithfulness)를 정량 평가할 때 |
+| | **DeepEval / Promptfoo** | 프롬프트나 모델 변경 후 배포 전(CI/CD) 단계에서 성능 회귀 및 안전성 테스트를 자동화할 때 |
+| **파이프라인 · 실험 관리**<br>*(Orchestration)* | **Apache Airflow** | 주기적인 사내 문서 수집·청킹·벡터 DB 갱신이나 일일 로그 집계·배치 평가 파이프라인(DAG)을 자동화할 때 |
+| | **MLflow** | LLM 파인튜닝 실험 파라미터·성능 기록 및 모델 버전(Registry)을 체계적으로 관리할 때 |
+| **백엔드 · 배포 인프라**<br>*(API & Infra)* | **FastAPI** | A/B 트래픽 라우팅, 가드레일 미들웨어, `/metrics` 노출 등 LLM 서비스 백엔드 API를 구축할 때 |
+| | **Docker** | 모델 서빙·모니터링·파이프라인 환경을 일관되게 컨테이너화하여 어디서든 동일하게 실행·배포할 때 |
+
+---
+
+### 2. 한눈에 보는 상황별 선택 가이드
+
+* 🔍 **"AI가 헛소리(환각)를 하거나 RAG가 엉뚱한 문서를 찾아올 때"** → `Arize Phoenix` / `Langfuse`
+* 🚨 **"트래픽이 몰려 서버 응답이 느려지거나 5xx 에러가 터졌을 때"** → `Prometheus` + `Grafana`
+* 🔀 **"여러 모델 API를 갈아끼우며 A/B 테스트하거나 장애 시 다른 모델로 우회할 때"** → `LiteLLM` + `FastAPI`
+* ✅ **"프롬프트를 고쳤는데 기존보다 성능이 떨어지지 않았는지 배포 전 검증할 때"** → `RAGAS` / `DeepEval` / `Promptfoo`
+* ⏰ **"매일 새벽 최신 문서를 긁어와 벡터 DB를 업데이트하거나 배치 평가를 돌릴 때"** → `Apache Airflow`
+* 🖥️ **"외부 API 대신 내 컴퓨터/자체 GPU에서 직접 오픈소스 모델을 띄울 때"** → `Ollama` (로컬) / `vLLM` (운영)
+
+</details>
 
 
 <details>
