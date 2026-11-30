@@ -39,6 +39,12 @@
 2026 11 12 [vLLM 심화 서빙 및 용량 산정](https://github.com/orthia194/aiffel-study/blob/main/2026/11/12/README.md)  
 2026 11 13 [LLM 서빙 엔진 성능 벤치마크: vLLM vs TensorRT-LLM](https://github.com/orthia194/aiffel-study/blob/main/2026/11/13/README.md)  
 2026 11 16 [LLM RAG 서빙 최적화 & 병목 분석](https://github.com/orthia194/aiffel-study/blob/main/2026/11/16/README.md)  
+2026 11 23 [가정용 8GB VRAM 로컬 환경 기반 규약집 RAG + 경량 LLM (4B AWQ)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/23/README.md)  
+2026 11 24 [🛠️ LLM 서빙 실험 통합 관리 및 MLOps 파이프라인 구축 (MLflow)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/24/README.md)  
+2026 11 25 [🐳☸️ Docker & Kubernetes 기반 MLOps 모델 서빙 정리](https://github.com/orthia194/aiffel-study/blob/main/2026/11/25/README.md)  
+2026 11 26 [Apache Airflow 3.3.2 학습 정리 & LLMOps RAG 파이프라인 실습](https://github.com/orthia194/aiffel-study/blob/main/2026/11/26/README.md)  
+2026 11 27 [📘 LLM Observability & RAG Evaluation Lab (OpenTelemetry + Arize Phoenix)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/27/README.md)  
+2026 11 30 [LLM RAG 서빙 최적화 & 병목 분석](https://github.com/orthia194/aiffel-study/blob/main/2026/11/30/README.md)  
 
 </details>
 
