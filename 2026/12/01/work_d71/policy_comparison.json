@@ -1,0 +1,12 @@
+{
+  "original": {
+    "ok": false,
+    "reasons": [
+      "맞음→틀림 문항 수 초과: 1개 ['Q1'], 허용=0"
+    ]
+  },
+  "alternate": {
+    "ok": true,
+    "reasons": []
+  }
+}

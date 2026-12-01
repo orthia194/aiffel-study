@@ -1,0 +1,24 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/work_d71
+[1mcollecting ... [0mcollected 15 items
+
+test_contracts.py::test_comparison [32mPASSED[0m[32m                                [  6%][0m
+test_contracts.py::test_incomparable[question] [32mPASSED[0m[32m                    [ 13%][0m
+test_contracts.py::test_incomparable[missing_question] [32mPASSED[0m[32m            [ 20%][0m
+test_contracts.py::test_incomparable[missing_condition] [32mPASSED[0m[32m           [ 26%][0m
+test_contracts.py::test_incomparable[bad_bool] [32mPASSED[0m[32m                    [ 33%][0m
+test_contracts.py::test_gate_cases[pass-True] [32mPASSED[0m[32m                     [ 40%][0m
+test_contracts.py::test_gate_cases[same_total_flip-False] [32mPASSED[0m[32m         [ 46%][0m
+test_contracts.py::test_gate_cases[missing_weight-False] [32mPASSED[0m[32m          [ 53%][0m
+test_contracts.py::test_gate_cases[different_questions-False] [32mPASSED[0m[32m     [ 60%][0m
+test_contracts.py::test_gate_cases[slow-False] [32mPASSED[0m[32m                    [ 66%][0m
+test_contracts.py::test_release_and_failure_preserves_current [32mPASSED[0m[32m     [ 73%][0m
+test_contracts.py::test_approval_and_source_boundaries [32mPASSED[0m[32m            [ 80%][0m
+test_contracts.py::test_duplicate_and_rollback [32mPASSED[0m[32m                    [ 86%][0m
+test_contracts.py::test_rollback_without_previous [32mPASSED[0m[32m                 [ 93%][0m
+test_my_boundary.py::test_my_boundary [32mPASSED[0m[32m                             [100%][0m
+
+[32m============================== [32m[1m15 passed[0m[32m in 0.40s[0m[32m ==============================[0m
+

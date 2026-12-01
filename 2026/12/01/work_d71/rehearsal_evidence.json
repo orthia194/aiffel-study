@@ -1,0 +1,42 @@
+{
+  "1_after_pass": {
+    "release_id": "rehearsal-70fdb900ace2-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v1",
+    "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796096770.9566276
+  },
+  "2_after_next_pass": {
+    "release_id": "rehearsal-856d7617cdf7-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v2",
+    "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796096771.0365605
+  },
+  "3_after_failed_attempt": {
+    "release_id": "rehearsal-856d7617cdf7-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v2",
+    "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796096771.0365605
+  },
+  "4_after_rollback": {
+    "release_id": "rehearsal-70fdb900ace2-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v1",
+    "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796096770.9566276
+  }
+}

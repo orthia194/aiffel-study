@@ -1,0 +1,10 @@
+{
+  "image": "사내 컨테이너 레지스트리의 배포 매니페스트에서 검증 완료된 고정 태그와 SHA-256 다이제스트(@sha256:...)를 확인하며 latest 태그는 사용하지 않음",
+  "model_mount": "호스트 모델 저장소(/srv/models/releases/)를 서빙 컨테이너의 /models 경로에 읽기 전용(:ro)으로 마운트하고, 비루트 서비스 계정에 읽기 권한만 부여해 current.json 참조 모델만 로드",
+  "network": "사내 API 게이트웨이/내부 클라이언트만 내부 전용 네트워크를 통해 모델 서버 추론 경로(예: http://model-serving.internal:8000/v1/...)를 TLS로 호출하며 외부 직접 노출은 차단",
+  "secrets": "코드·이미지·설정 파일에 키를 직접 적지 않고, 배포 시 사내 시크릿 저장소(Vault/KMS) 또는 런타임 환경변수·시크릿 마운트(/run/secrets/)로만 주입",
+  "readiness": "트래픽 전환 전 /ready 프로브 200 OK 응답, 서빙 모델의 release_id·sha256이 current.json과 일치하는지, 스모크 추론 정상 응답 및 초기 TTFT·ITL 지연을 확인한 뒤 요청 라우팅",
+  "rollback": "rollback()으로 current.json을 previous.json으로 복구 후 서빙 프로세스 재로드(또는 재시작), 복구된 release_id 반영 여부·/ready 정상 응답·요청 실패 0건·TTFT/ITL SLO 회복 여부를 확인",
+  "ci_evidence": "test_status.json, ci_test.log, ci_rehearsal.json, .github/workflows/release.yml, rehearsal_evidence.json, observations.json",
+  "actual_deployment": "미수행: 이 과제는 로컬 파일 기반 출시 리허설입니다."
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "case": "pass",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": true,
+      "reasons": []
+    }
+  },
+  {
+    "case": "same_total_flip",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [
+      "Q1"
+    ],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "맞음→틀림 문항 수 초과: 1개 ['Q1'], 허용=0"
+      ]
+    }
+  },
+  {
+    "case": "missing_weight",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "후보 weights_gib 측정값 누락 또는 오류"
+      ]
+    }
+  },
+  {
+    "case": "different_questions",
+    "comparable": false,
+    "reasons": [
+      "조건 불일치: question_hash (synthetic-eight-v1 != different-input)"
+    ],
+    "base_correct": null,
+    "candidate_correct": null,
+    "flips": null,
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "조건 불일치: question_hash (synthetic-eight-v1 != different-input)"
+      ]
+    }
+  },
+  {
+    "case": "slow",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "후보 curve[0] ttft_p99 초과: 3.0 > 2.0"
+      ]
+    }
+  },
+  {
+    "case": "next_pass",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": true,
+      "reasons": []
+    }
+  }
+]

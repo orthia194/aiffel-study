@@ -1,0 +1,12 @@
+[
+  {
+    "step": "Regression",
+    "returncode": 0,
+    "stdout": "\u001b[1m============================= test session starts ==============================\u001b[0m\nplatform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python\ncachedir: .pytest_cache\nrootdir: /workspace/work_d71\n\u001b[1mcollecting ... \u001b[0mcollected 15 items\n\ntest_contracts.py::test_comparison \u001b[32mPASSED\u001b[0m\u001b[32m                                [  6%]\u001b[0m\ntest_contracts.py::test_incomparable[question] \u001b[32mPASSED\u001b[0m\u001b[32m                    [ 13%]\u001b[0m\ntest_contracts.py::test_incomparable[missing_question] \u001b[32mPASSED\u001b[0m\u001b[32m            [ 20%]\u001b[0m\ntest_contracts.py::test_incomparable[missing_condition] \u001b[32mPASSED\u001b[0m\u001b[32m           [ 26%]\u001b[0m\ntest_contracts.py::test_incomparable[bad_bool] \u001b[32mPASSED\u001b[0m\u001b[32m                    [ 33%]\u001b[0m\ntest_contracts.py::test_gate_cases[pass-True] \u001b[32mPASSED\u001b[0m\u001b[32m                     [ 40%]\u001b[0m\ntest_contracts.py::test_gate_cases[same_total_flip-False] \u001b[32mPASSED\u001b[0m\u001b[32m         [ 46%]\u001b[0m\ntest_contracts.py::test_gate_cases[missing_weight-False] \u001b[32mPASSED\u001b[0m\u001b[32m          [ 53%]\u001b[0m\ntest_contracts.py::test_gate_cases[different_questions-False] \u001b[32mPASSED\u001b[0m\u001b[32m     [ 60%]\u001b[0m\ntest_contracts.py::test_gate_cases[slow-False] \u001b[32mPASSED\u001b[0m\u001b[32m                    [ 66%]\u001b[0m\ntest_contracts.py::test_release_and_failure_preserves_current \u001b[32mPASSED\u001b[0m\u001b[32m     [ 73%]\u001b[0m\ntest_contracts.py::test_approval_and_source_boundaries \u001b[32mPASSED\u001b[0m\u001b[32m            [ 80%]\u001b[0m\ntest_contracts.py::test_duplicate_and_rollback \u001b[32mPASSED\u001b[0m\u001b[32m                    [ 86%]\u001b[0m\ntest_contracts.py::test_rollback_without_previous \u001b[32mPASSED\u001b[0m\u001b[32m                 [ 93%]\u001b[0m\ntest_my_boundary.py::test_my_boundary \u001b[32mPASSED\u001b[0m\u001b[32m                             [100%]\u001b[0m\n\n\u001b[32m============================== \u001b[32m\u001b[1m15 passed\u001b[0m\u001b[32m in 1.33s\u001b[0m\u001b[32m ==============================\u001b[0m\n"
+  },
+  {
+    "step": "Evaluate saved artifacts",
+    "returncode": 0,
+    "stdout": "{\n  \"ok\": true,\n  \"reasons\": []\n}\n"
+  }
+]
