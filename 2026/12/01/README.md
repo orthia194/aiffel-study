@@ -94,5 +94,5 @@
   - `pass` 승격 → `next_pass` 교체 → 실패 후보(`slow`) 시도 시 `current.json` 불변 → `rollback()` 후 첫 참조 복구 결과를 확인했습니다.
 
 - **테스트·CI 리허설 (`pytest` 및 `ci_rehearsal.json`)**  
-  ![직접 추가한 테스트와 CI 리허설 결과 화면](screenshots/03-test-ci.png)
+  ![직접 추가한 테스트와 CI 리허설 결과 화면](screenshots/03-test-ci1.png)
   - 공개 테스트 14건과 `test_my_boundary` 1건 총 15건 통과 및 `Regression`·`Evaluate saved artifacts` 단계 종료 코드 `0`을 확인했습니다.
