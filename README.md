@@ -45,6 +45,9 @@
 2026 11 26 [Apache Airflow 3.3.2 학습 정리 & LLMOps RAG 파이프라인 실습](https://github.com/orthia194/aiffel-study/blob/main/2026/11/26/README.md)  
 2026 11 27 [📘 LLM Observability & RAG Evaluation Lab (OpenTelemetry + Arize Phoenix)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/27/README.md)  
 2026 11 30 [📊 LLM 서비스 모니터링과 A/B 테스트 (LLMOps)](https://github.com/orthia194/aiffel-study/blob/main/2026/11/30/README.md)  
+2026 12 01 [경량화 파이프라인 수행 기록](https://github.com/orthia194/aiffel-study/blob/main/2026/12/01/README.md)  
+2026 12 02 [🛡️ LLM 보안 학습 노트: 프롬프트 인젝션 (Prompt Injection)](https://github.com/orthia194/aiffel-study/blob/main/2026/12/02/README.md)  
+2026 12 03 [🔐 LLM Security Audit & Model Supply Chain Study](https://github.com/orthia194/aiffel-study/blob/main/2026/12/03/README.md)  
 
 </details>
 
