@@ -48,6 +48,7 @@
 2026 12 01 [경량화 파이프라인 수행 기록](https://github.com/orthia194/aiffel-study/blob/main/2026/12/01/README.md)  
 2026 12 02 [🛡️ LLM 보안 학습 노트: 프롬프트 인젝션 (Prompt Injection)](https://github.com/orthia194/aiffel-study/blob/main/2026/12/02/README.md)  
 2026 12 03 [🔐 LLM Security Audit & Model Supply Chain Study](https://github.com/orthia194/aiffel-study/blob/main/2026/12/03/README.md)  
+2026 12 04 [🔴 LLM Red Teaming & RAG Security Lab](https://github.com/orthia194/aiffel-study/blob/main/2026/12/04/README.md)  
 
 </details>
 
