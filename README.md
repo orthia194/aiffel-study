@@ -1,8 +1,18 @@
 # 🚀 나만의 학습 저장소
 
+> **빠른 이동:** [1. 수집·전처리](#1-문서-수집-및-텍스트-전처리) | [2. 파이프라인](#2-데이터-파이프라인-설계) | [3. 벡터 검색](#3-벡터-검색-및-vector-db) | [4. 폐쇄망·서빙](#4-폐쇄망-배포-및-서빙-인프라) | [5. 합성 데이터](#5-합성-데이터-구축-및-llm-평가) | [6. 웹 API](#6-웹-api-및-모델-서빙-기초) | [💡 양자화 요약](#-llm-양자화-포맷-3가지-핵심-요약)
+
 ---
 
-> **빠른 이동:** [1. 수집·전처리](#1-문서-수집-및-텍스트-전처리) | [2. 파이프라인](#2-데이터-파이프라인-설계) | [3. 벡터 검색](#3-벡터-검색-및-vector-db) | [4. 폐쇄망·서빙](#4-폐쇄망-배포-및-서빙-인프라) | [5. 합성 데이터](#5-합성-데이터-구축-및-llm-평가) | [6. 웹 API](#6-웹-api-및-모델-서빙-기초) | [💡 양자화 요약](#-llm-양자화-포맷-3가지-핵심-요약)
+## 🧪 사이드 프로젝트 ([orthia194/sideproject](https://github.com/orthia194/sideproject))
+
+> 학습한 이론을 직접 구현·실험한 LLM 심화 프로젝트 저장소입니다.
+
+| 날짜 | 프로젝트 | 핵심 내용 |
+| :---: | :--- | :--- |
+| **2026.12.06** | [Speculative Decoding](https://github.com/orthia194/sideproject/tree/main/20261206-SpeculativeDecoding) | Speculative Decoding 기반 추론 가속화 구현 |
+| **2026.12.05** | [GRPO](https://github.com/orthia194/sideproject/tree/main/20261205-GRPO) | GRPO(Group Relative Policy Optimization) 학습 실험 |
+| **2026.11.29** | [7B Pruned](https://github.com/orthia194/sideproject/tree/main/20261129-7Bpruned) | 7B LLM 프루닝(Pruning) 경량화 프로젝트 |
 
 ---
 
