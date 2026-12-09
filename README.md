@@ -20,6 +20,8 @@
 <summary><b>📅 학습 일지</b></summary>
 
 #### 🗓️ 2026년 12월 — LLM 보안 · Red Teaming · 온프레미스 아키텍처
+* **2026.12.09** | [🧠 AI 추론 인프라 & GPU 분산 처리 핵심 정리](https://github.com/orthia194/aiffel-study/blob/main/2026/12/09/README.md)
+* **2026.12.08** | [🛡️ AI 거버넌스(Governance) & 가드레일(Guardrails) 학습 정리](https://github.com/orthia194/aiffel-study/blob/main/2026/12/08/README.md)
 * **2026.12.07** | [🔐 고보안 온프레미스 RAG 권한 통제 아키텍처 (Zero-Trust Design)](https://github.com/orthia194/aiffel-study/blob/main/2026/12/07/README.md)
 * **2026.12.04** | [🔴 LLM Red Teaming & RAG Security Lab](https://github.com/orthia194/aiffel-study/blob/main/2026/12/04/README.md)
 * **2026.12.03** | [🔐 LLM Security Audit & Model Supply Chain Study](https://github.com/orthia194/aiffel-study/blob/main/2026/12/03/README.md)
