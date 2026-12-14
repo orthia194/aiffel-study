@@ -13,7 +13,7 @@
 | **2026.12.06** | [Speculative Decoding](https://github.com/orthia194/sideproject/tree/main/20261206-SpeculativeDecoding) | Speculative Decoding 기반 추론 가속화 구현 |
 | **2026.12.05** | [GRPO](https://github.com/orthia194/sideproject/tree/main/20261205-GRPO) | GRPO(Group Relative Policy Optimization) 학습 실험 |
 | **2026.11.29** | [7B Pruned](https://github.com/orthia194/sideproject/tree/main/20261129-7Bpruned) | 7B LLM 프루닝(Pruning) 경량화 프로젝트 |
-| **2026.11.23** | [RAG , 4B 지식증류]([https://github.com/orthia194/sideproject/tree/main/20261129-7Bpruned](https://github.com/orthia194/aiffel-study/blob/main/2026/11/23/README.md) | DLthon2 [가정용 8GB VRAM 로컬 환경 기반 규약집 RAG + 경량 LLM (4B AWQ) |
+| **2026.11.23** | [RAG , 4B 지식증류](https://github.com/orthia194/aiffel-study/blob/main/2026/11/23/README.md) | DLthon2 [가정용 8GB VRAM 로컬 환경 기반 규약집 RAG + 경량 LLM (4B AWQ) |
 
 ---
 
